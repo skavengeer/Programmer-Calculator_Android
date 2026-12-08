@@ -1,0 +1,1 @@
+A simple programmer calculator for Android with HEX, DEC, OCT, BIN support and bitwise operations.<img width="530" height="1144" alt="4" src="https://github.com/user-attachments/assets/64660812-4317-48e9-9941-08ecc74653f5" />
